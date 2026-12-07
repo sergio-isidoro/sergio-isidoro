@@ -6,7 +6,8 @@
 
 <div align="center">
   
-## About Me
+## About Me 
+[![Follow](https://img.shields.io/badge/Follow-%40sergio--isidoro-181717?style=for-the-badge&logo=github)](https://github.com/sergio-isidoro)
   
 </div>
 
