@@ -36,6 +36,8 @@ I live for hunting down "impossible" bugs and optimizing communication protocols
   
 ## Tech Stack
 
+[![Snake animation](dist/github-snake-dark.svg#gh-dark-mode-only)](#)
+
 ### Programming Languages
 [![Assembly](https://img.shields.io/badge/Assembly-555555)](https://en.wikipedia.org/wiki/Assembly_language)
 &nbsp;
@@ -164,10 +166,7 @@ I live for hunting down "impossible" bugs and optimizing communication protocols
 &nbsp;
 [![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)](https://en.wikipedia.org/wiki/Adobe_Photoshop)
 
-<br><br>
-
-[![Snake animation](dist/github-snake-dark.svg#gh-dark-mode-only)](#)
-
+<br></br>
 [![Visitor](https://visitor-badge.laobi.icu/badge?page_id=sergio-isidoro)](#)
 
 </div>
