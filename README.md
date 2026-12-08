@@ -166,8 +166,6 @@ I live for hunting down "impossible" bugs and optimizing communication protocols
 
 <br><br>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sergio-isidoro&layout=donut&theme=github_dark&langs_count=10)](#)
-
 [![Snake animation](dist/github-snake-dark.svg#gh-dark-mode-only)](#)
 
 [![Visitor](https://visitor-badge.laobi.icu/badge?page_id=sergio-isidoro)](#)
