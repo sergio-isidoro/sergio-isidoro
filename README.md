@@ -36,8 +36,6 @@ I live for hunting down "impossible" bugs and optimizing communication protocols
   
 ## Tech Stack
 
-[![Snake animation](dist/github-snake-dark.svg#gh-dark-mode-only)](#)
-
 ### Programming Languages
 [![Assembly](https://img.shields.io/badge/Assembly-555555)](https://en.wikipedia.org/wiki/Assembly_language)
 &nbsp;
